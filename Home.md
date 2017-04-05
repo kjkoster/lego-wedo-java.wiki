@@ -1,6 +1,10 @@
 Welcome to the lego-wedo-java wiki!
 
-This Wiki documents the use of the lego-wedo-java library.
+This Wiki documents the use of the lego-wedo-java library. this library allows you to control you LEGO contraptions using a computer and the Java programming language.
+
+# Documentation
+
+We support USB LEGO WeDo hubs and Vengit Ltd. SBrick and SBrick Plus.
 
 # Terminology
 
@@ -11,4 +15,3 @@ This Wiki documents the use of the lego-wedo-java library.
 **Port**: A connection point on the hub, typically for a LEGO PF connector. Some functions of the hibs are modeled as specialised bricks on ports for simplicity.
 
 **Brick**: Typically a LEGO PF brick. Alternatively a specialty function on one of the hubs, modeled as though it were a regular brick.
-
