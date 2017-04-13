@@ -10,11 +10,27 @@ This page documents how to control your LEGO contraptions using a USB LEGO WeDo 
     <groupId>org.kjkoster</groupId>
     <artifactId>lego-wedo-java</artifactId>
     <version>2.1</version>
-</dependency>`
+</dependency>
 ```
-3. Add to your Java program:
+3. Use this code to get started. It runs the motor on port A for 5 seconds.
 
-    `XXX`
+```java
+import static java.util.concurrent.TimeUnit.SECONDS;
+
+import org.kjkoster.wedo.systems.wedo.WeDoBricks;
+import org.kjkoster.wedo.transport.usb.Usb;
+
+public class WeDoUsbExample {
+    public static void main(final String[] args) throws InterruptedException {
+        final Usb usb = new Usb(false);
+        final WeDoBricks weDoBricks = new WeDoBricks(usb, false);
+
+        weDoBricks.motorA((byte) 0xff);
+        Thread.sleep(SECONDS.toMillis(5L));
+        weDoBricks.motorA((byte) 0x00);
+    }
+}
+```
 
 # Hardware
 
