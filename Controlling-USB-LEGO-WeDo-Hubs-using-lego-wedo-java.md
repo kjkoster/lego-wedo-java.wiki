@@ -44,7 +44,7 @@ To grant non-root users to access the WeDo devices, create a file named `/etc/ud
 ATTRS{idVendor}=="0694", ATTRS{idProduct}=="0003", SUBSYSTEMS=="usb", ACTION=="add", MODE="0666"
 ```
 
-Then unplug the WeDO hubs and plug them back in. Your LEGO WeDo hubs should now be accessible.
+Then unplug the WeDo hubs and plug them back in. Your LEGO WeDo hubs should now be accessible.
 
 # Testing on Command Line
 Lego-wedo-java comes with a command line utility that you may use to get started without coding. The utility was designed to be used for quick experiments. You will find it is very limited in what features of WeDo it exposes.
