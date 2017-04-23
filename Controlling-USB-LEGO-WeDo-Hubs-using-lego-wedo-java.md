@@ -1,7 +1,6 @@
 This page documents how to control your LEGO contraptions using a USB LEGO WeDo Hub. [LEGO WeDo](https://education.lego.com/en-us/products/lego-education-wedo-construction-set/9580) is a great way to get young kids interested in robotics.
 
 # TL;DR
-
 1. Hook up your LEGO WeDo USB Hub to the USB port of your machine. Plug a motor into port A on your hub.
 2. Add to pom.xml:
 
@@ -130,7 +129,7 @@ LEGO USB Hub V1.00
   brick B: unknown
 ```
 
-Notice how the identification byte for the motor changes from [id B: 0xef] to [id B: 0x02]. Other libraries take the approach to lump the "running" ID's with the motor ID's, but that causes shining lights to show up as a running motor, which is also confusing.
+Notice how the identification byte for the motor changes from `[id B: 0xef]` to `[id B: 0x02]`. Other libraries take the approach to lump the "running" ID's with the motor ID's, but that causes shining lights to show up as a running motor, which is also confusing.
 
 The programmatic API has a cache that remembers what brick was found on what connector. So using the WeDoBricks class solves this problem for you. At the same time it tries to deal with the dynamic nature of LEGO and USB. Both USB LEGO WeDo hubs and WeDo bricks may come and go at any time. The cache works pretty good, but you can still fool it by switching from a motor to a light while the motor was running.
 
