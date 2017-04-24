@@ -134,3 +134,11 @@ Notice how the identification byte for the motor changes from `[id B: 0xef]` to 
 The programmatic API has a cache that remembers what brick was found on what connector. So using the WeDoBricks class solves this problem for you. At the same time it tries to deal with the dynamic nature of LEGO and USB. Both USB LEGO WeDo hubs and WeDo bricks may come and go at any time. The cache works pretty good, but you can still fool it by switching from a motor to a light while the motor was running.
 
 To summarise: when using the **command line utility**, brick identification fails for motors and lights that are on. Use `./wedo reset` to switch them off. The **programmatic API** caches the brick identifier and does not suffer from the same problem.
+
+# Reference
+This code was written using these projects as reference:
+
+* [https://github.com/itdaniher/WeDoMore]()
+* [https://github.com/Salaboy/lego-wedo4j]()
+* [https://github.com/PetrGlad/lego-wedo4j]()
+* [https://github.com/LLK/scratchx/blob/gh-pages/scratch_extensions/wedoExtension.js]()
