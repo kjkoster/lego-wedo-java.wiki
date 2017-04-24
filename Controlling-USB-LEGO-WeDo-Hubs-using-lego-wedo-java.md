@@ -138,7 +138,7 @@ To summarise: when using the **command line utility**, brick identification fail
 # Reference
 This code was written using these projects as reference:
 
-* [https://github.com/itdaniher/WeDoMore]()
-* [https://github.com/Salaboy/lego-wedo4j]()
-* [https://github.com/PetrGlad/lego-wedo4j]()
-* [https://github.com/LLK/scratchx/blob/gh-pages/scratch_extensions/wedoExtension.js]()
+* [https://github.com/itdaniher/WeDoMore](https://github.com/itdaniher/WeDoMore)
+* [https://github.com/Salaboy/lego-wedo4j](https://github.com/Salaboy/lego-wedo4j)
+* [https://github.com/PetrGlad/lego-wedo4j](https://github.com/PetrGlad/lego-wedo4j)
+* [https://github.com/LLK/scratchx/blob/gh-pages/scratch_extensions/wedoExtension.js](https://github.com/LLK/scratchx/blob/gh-pages/scratch_extensions/wedoExtension.js)
